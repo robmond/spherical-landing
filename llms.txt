@@ -1,16 +1,33 @@
 # Spherical
 
-> Firma de innovación y tecnología con sede en Santiago, Chile. Implementa inteligencia artificial y transformación digital en empresas de Chile y Latinoamérica.
+> Firma de innovación fraccional y tecnología con sede en Santiago, Chile. Implementa inteligencia artificial y transformación digital en empresas de Chile y Latinoamérica. Fundada en 2018.
 
 ## Sprints
 
-- [Sprints · Innovación Corporativa](https://spherical.cl/sprints.html): Programa de innovación corporativa de Spherical, también llamado Sprint de Innovación Corporativa. Tiene cuatro etapas (Descubrir, Crear, Implementar y Evolucionar) para que los equipos de una empresa construyan sus propias soluciones con inteligencia artificial, con autonomía, gobernanza y metodología, y con acompañamiento después del sprint.
-- [Intraemprendimiento e IA: la experiencia con Eurofarma](https://spherical.cl/blog/intraemprendimiento-ia-empresas.html): Artículo sobre cómo capacitar a los equipos de una empresa para resolver sus propios problemas con IA, con el caso Eurofarma.
+- [Sprints · Innovación Corporativa](https://spherical.cl/sprints.html): Programa de innovación corporativa de Spherical, también llamado Sprint de Innovación Corporativa. Tiene cuatro etapas (Descubrir, Crear, Implementar y Evolucionar) para que los equipos de una empresa construyan sus propias soluciones con inteligencia artificial, con autonomía, gobernanza y metodología, y con acompañamiento después del sprint. No requiere conocimiento técnico previo.
 
 ## Servicios
 
-- [IA Empresarial](https://spherical.cl/ia-empresarial-v2.html): Diagnóstico, implementación y acompañamiento en IA empresarial.
-- [Marketing Digital](https://spherical.cl/ecosistemas-digitales.html): Ecosistema digital con IA integrada: web, campañas, CRM, chatbots y producción audiovisual.
+- [IA Empresarial](https://spherical.cl/ia-empresarial-v2.html): Diagnóstico de madurez, implementación y acompañamiento en inteligencia artificial para empresas. Incluye automatización de procesos, agentes conversacionales y transformación organizacional.
+- [Ecosistemas Digitales](https://spherical.cl/ecosistemas-digitales.html): Ecosistema digital con IA integrada: web, campañas, CRM, chatbots y producción audiovisual.
+- [Partner de Innovación Fraccional](https://spherical.cl/partner-innovacion-fraccional.html): Modelo de acompañamiento continuo donde Spherical actúa como equipo externo de innovación de una empresa, sumando capacidad sprint a sprint sin costo de planilla.
+- [Taller Ejecutivo de IA](https://spherical.cl/taller-ia-ejecutivo.html): Taller para equipos directivos sobre inteligencia artificial aplicada a la empresa.
+
+## Blog
+
+- [Caso Eurofarma: de problema interno a solución con IA](https://spherical.cl/blog/caso-eurofarma-ia.html): Cómo Eurofarma implementó una solución de IA con sus propios equipos usando el programa Sprints de Spherical.
+- [La tecnología no es el problema: por qué la mayoría de las transformaciones digitales fallan](https://spherical.cl/blog/la-tecnologia-no-es-el-problema.html): Análisis de las causas reales del fracaso en transformación digital.
+- [El fin de las estructuras pesadas en marketing y ventas](https://spherical.cl/blog/el-fin-estructuras-pesadas-marketing-ventas.html): Por qué el modelo fraccional está reemplazando las agencias y áreas internas tradicionales.
+- [Qué resuelve un partner de innovación fraccional y qué le exige a tu empresa](https://spherical.cl/blog/partner-innovacion-fraccional.html): Explicación del modelo de partner fraccional, cuándo conviene y qué implica para la organización.
+- [¿Qué significa ser un Growth Partner y por qué es el modelo ideal hoy?](https://spherical.cl/blog/que-significa-growth-partner.html): Diferencias entre un Growth Partner y una consultora tradicional.
+- [Cómo la IA Facilita la Creación de Contenido para Equipos de Trabajo](https://spherical.cl/blog/ia-creacion-contenido-equipos.html): Herramientas y flujos para que equipos sin perfil técnico produzcan contenido con IA.
+- [Spherical y Komatsu: e-Learning para la Industria con IA](https://spherical.cl/blog/elearning-komatsu.html): Desarrollo de plataforma de e-learning con IA para capacitación industrial.
+- [Transformando la Atención en Salud con Conectapacientes.cl](https://spherical.cl/blog/conectapacientes-salud-roche.html): Caso de transformación digital en el sector salud.
+- [Diseño de Servicios Transbank: Optimizando la Red de Vendedores Externos](https://spherical.cl/blog/diseno-servicios-transbank.html): Proyecto de diseño de servicios para Transbank.
+- [Integración de Datos en la Experiencia de Usuario](https://spherical.cl/blog/integracion-datos-experiencia-usuario.html): Cómo la integración de datos mejora la experiencia de cliente.
+- [La Importancia del Desarrollo Low-Code para Startups](https://spherical.cl/blog/low-code-startups.html): Ventajas del desarrollo low-code para empresas en etapa temprana.
+- [Ver la oportunidad no es la ventaja. Saber qué hacer con ella, sí.](https://spherical.cl/blog/safetime-oportunidad-mercado.html): Reflexión sobre oportunidades de mercado y ejecución.
+- [Mentoreando la Innovación: Colaboración con la Universidad Católica](https://spherical.cl/blog/mentoria-innovacion-uc.html): Programa de mentoría de innovación con la UC de Chile.
 
 ## Contacto
 

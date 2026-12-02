@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://spherical.cl/</loc>
-    <lastmod>2026-06-07</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/sprints.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/ia-empresarial-v2.html</loc>
+    <lastmod>2026-06-07</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://spherical.cl/ecosistemas-digitales.html</loc>
@@ -13,21 +23,86 @@
   <url>
     <loc>https://spherical.cl/ia-empresarial.html</loc>
     <lastmod>2026-06-07</lastmod>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://spherical.cl/taller-ia.html</loc>
+    <loc>https://spherical.cl/taller-ia-ejecutivo.html</loc>
     <lastmod>2026-06-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://spherical.cl/ia-empresarial-v2.html</loc>
-    <lastmod>2026-06-07</lastmod>
+    <loc>https://spherical.cl/blog/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/partner-innovacion-fraccional.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/caso-eurofarma-ia.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/la-tecnologia-no-es-el-problema.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/ia-creacion-contenido-equipos.html</loc>
+    <lastmod>2026-03-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://spherical.cl/sprints.html</loc>
-    <lastmod>2026-09-23</lastmod>
-    <priority>0.9</priority>
+    <loc>https://spherical.cl/blog/el-fin-estructuras-pesadas-marketing-ventas.html</loc>
+    <lastmod>2026-02-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/que-significa-growth-partner.html</loc>
+    <lastmod>2026-02-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/safetime-oportunidad-mercado.html</loc>
+    <lastmod>2026-01-15</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/mentoria-innovacion-uc.html</loc>
+    <lastmod>2025-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/low-code-startups.html</loc>
+    <lastmod>2025-11-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/integracion-datos-experiencia-usuario.html</loc>
+    <lastmod>2025-10-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/elearning-komatsu.html</loc>
+    <lastmod>2025-09-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/diseno-servicios-transbank.html</loc>
+    <lastmod>2025-08-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/conectapacientes-salud-roche.html</loc>
+    <lastmod>2025-07-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spherical.cl/blog/caso-grupo-imagine.html</loc>
+    <lastmod>2025-06-01</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
